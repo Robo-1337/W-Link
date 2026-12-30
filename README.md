@@ -180,7 +180,6 @@ W-Link Client ── mutual TLS 1.3, pinned keys ──▶ W-Link Node (TCP 4790
 | `native/remote-gpu` | The Vulkan driver, the GPU server, and their protocol |
 | `docs` | The pictures in this file |
 | `scripts` | Signing keys, third-party notices, and the export for publishing |
-| `tools/asus-fan-control` | A separate small tool for some ASUS laptops |
 
 ## Limits
 
@@ -188,6 +187,12 @@ W-Link Client ── mutual TLS 1.3, pinned keys ──▶ W-Link Node (TCP 4790
 - **Windows shows one desktop at a time.** Desktop access works on the desktop the node runs in.
 - **Windows' permission prompts and the lock screen** take no input from a live view, also with administrator windows on. Someone has to answer them at that PC. The desktop tools for AI apps cannot use administrator windows at all.
 - **Key exchange arithmetic** during pairing is not constant-time. The codes are random and live for two minutes.
+
+## Built with W-Link
+
+Software that was made through W-Link. These are projects of their own, not part of W-Link:
+
+- **ASUS Fan Control**: a small Windows app that shows the temperature and calms the fans of an ASUS ROG G551JM laptop. An AI app on another PC wrote it, built it, and tried it on that laptop through W-Link's tools.
 
 ## License
 
