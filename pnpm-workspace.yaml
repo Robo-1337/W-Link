@@ -1,0 +1,15 @@
+packages:
+  - packages/*
+  - apps/*
+
+allowBuilds:
+  electron: true
+  # Only the Squirrel installer target needs it. W-Link ships portable exes.
+  electron-winstaller: false
+  esbuild: true
+
+# Fixed versions of what the packaging tools pull in (build time only: nothing of it is in the apps).
+overrides:
+  'tar@<8.0.2': ^8.0.2
+  'minimatch@>=7 <11.0.8': ^11.0.8
+  'semver@>=7 <7.8.6': ^7.8.6

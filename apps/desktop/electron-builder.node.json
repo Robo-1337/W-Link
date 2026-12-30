@@ -1,0 +1,76 @@
+{
+  "appId": "local.wlink.node",
+  "productName": "W-Link Node",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "out/**/*",
+    "!out/wlink-*.cjs",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "../../native/remote-gpu/build",
+      "to": "remote-gpu",
+      "filter": [
+        "wlink-gpu-server.exe"
+      ]
+    },
+    {
+      "from": "../../native/helpers/build",
+      "to": "helpers",
+      "filter": [
+        "helpers.json",
+        "wlink-agent.exe",
+        "wlink-input.exe",
+        "wlink-job.exe",
+        "wlink-kvm.exe",
+        "wlink-procs.exe",
+        "wlink-system.exe",
+        "wlink-ui.exe",
+        "wlink-update.exe"
+      ]
+    },
+    {
+      "from": "../../THIRD-PARTY-NOTICES.txt",
+      "to": "THIRD-PARTY-NOTICES.txt"
+    }
+  ],
+  "extraMetadata": {
+    "main": "out/main-node.cjs",
+    "name": "wlink-node",
+    "description": "W-Link Node",
+    "author": {
+      "name": "W-Link"
+    }
+  },
+  "asar": true,
+  "electronLanguages": [
+    "en-US"
+  ],
+  "win": {
+    "target": "portable",
+    "icon": "build/icon.ico",
+    "signtoolOptions": {
+      "sign": "./scripts/pack-hooks.mjs",
+      "signingHashAlgorithms": [
+        "sha256"
+      ]
+    }
+  },
+  "portable": {
+    "artifactName": "W-Link-Node-${version}.exe",
+    "unpackDirName": "W-Link Node"
+  },
+  "electronDist": "node_modules/electron/dist",
+  "copyright": "Copyright © 2026 W-Link",
+  "afterSign": "./scripts/pack-hooks.mjs",
+  "electronFuses": {
+    "runAsNode": false,
+    "enableNodeOptionsEnvironmentVariable": false,
+    "enableNodeCliInspectArguments": false,
+    "enableEmbeddedAsarIntegrityValidation": true,
+    "onlyLoadAppFromAsar": true
+  }
+}

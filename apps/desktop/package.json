@@ -1,0 +1,27 @@
+{
+  "name": "@wlink/desktop",
+  "type": "module",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "description": "W-Link Node and W-Link Client: two small portable Windows apps built from one codebase.",
+  "main": "out/main-node.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start:node": "node scripts/build.mjs && electron out/main-node.cjs",
+    "start:client": "node scripts/build.mjs && electron out/main-client.cjs",
+    "dist": "node scripts/dist.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test-in-electron.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@types/node": "^24.0.0",
+    "@wlink/core": "workspace:*",
+    "electron": "^43.9.2",
+    "electron-builder": "^26.16.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^6.0.3",
+    "zod": "^4.6.7"
+  }
+}

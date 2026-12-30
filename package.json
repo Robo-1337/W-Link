@@ -1,0 +1,19 @@
+{
+  "name": "wlink-root",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.24.0",
+  "description": "W-Link: share a stronger PC's GPU, CPU, and tools with a weaker PC on the home network.",
+  "license": "MIT",
+  "scripts": {
+    "test": "pnpm -F @wlink/core test && pnpm -F @wlink/desktop test",
+    "typecheck": "pnpm -r typecheck",
+    "build": "pnpm -F @wlink/desktop build",
+    "start:node": "pnpm -F @wlink/desktop start:node",
+    "start:client": "pnpm -F @wlink/desktop start:client",
+    "dist": "pnpm -F @wlink/desktop dist",
+    "android:node": "cd apps/android && .\\gradlew.bat :link:testDebugUnitTest :node:testDebugUnitTest :node:assembleRelease && copy /Y node\\build\\outputs\\apk\\release\\node-release.apk ..\\desktop\\dist\\W-Link-Node-Android-0.1.0.apk",
+    "android": "cd apps/android && .\\gradlew.bat :link:testDebugUnitTest :app:testDebugUnitTest :app:assembleRelease && copy /Y app\\build\\outputs\\apk\\release\\app-release.apk ..\\desktop\\dist\\W-Link-Android-0.1.0.apk"
+  }
+}

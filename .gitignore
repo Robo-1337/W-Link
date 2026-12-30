@@ -1,0 +1,22 @@
+node_modules/
+out/
+dist/
+dist-new/
+dist-next/
+*.log
+.vitest/
+coverage/
+
+# Notes of whoever runs this copy: their PCs, addresses, and test logs.
+notes.local/
+NOTES.local.md
+
+# Keys never belong in here (see scripts/signing.mjs).
+*.pem
+*.pfx
+*.p12
+*.jks
+*.sig
+*.wlink-invite
+keystore.properties
+local.properties

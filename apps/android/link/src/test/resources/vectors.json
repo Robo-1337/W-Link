@@ -1,0 +1,31 @@
+{
+  "nodeFp": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+  "clientFp": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+  "session": "070a0d101316191c1f2225282b2e3134373a3d404346494c4f5255585b5e6164",
+  "code": "042517",
+  "channel": "572d4c696e6b2070616972696e672076317ca1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+  "generator": "f862aa8171f488a02317cc215ac8ea02525f146bc12627ee17d2c562a3bb9f51",
+  "clientSecret": "070c11161b20252a2f34393e43484d52575c61666b70757a7f84898e93989da2",
+  "nodeSecret": "07121d28333e49545f6a75808b96a1acb7c2cdd8e3eef9040f1a25303b46515c",
+  "clientShare": "7e30b7d26930921a3ff86216cecbc8748f0f5cfccd0dda3602e2ec61ead1626a",
+  "nodeShare": "4aa47519aaac05a7c11bd981629ed9c493c0071dd96f734d6af40e7a86fb4b04",
+  "sessionKey": "77e9a89c52b4b9dbcc164f4dfd7528bfed618ed632b5355f5852d7dbbf078d4c",
+  "nodeName": "DESKTOP-TEST",
+  "clientName": "Galaxy S22",
+  "nodeTag": "0701c2ed874d801ad8d1dd05ee2da132ebd90936b049b9fbfcc16800425ddf2b",
+  "clientTag": "f553b87cb2e9705eb02405505b2ec7e790da1b9ac81b8e223a91cff7a512a89d",
+  "linkKey": "jAwLdyPmrygQQPnS4v-IEeMy4ZWyBlnWJXEza9qgWPw",
+  "cipherKey": "ffa71b4597176eed426daedf5b9a25ad552a3f3f523deda25ed40b50763f0ec8",
+  "sealedReply": {
+    "v": 1,
+    "ts": 1765800000000,
+    "nonce": "bm9uY2Utbm9uY2Utbm9uY2U",
+    "iv": "HJl6ZeQ4qTTD8G6w",
+    "data": "OZTqK1M94YLRVfwNQfGVpcab7PuaB5UDR8qJZNp2T2s4H8y4TLhaH8-YNV6H15gFX2m9o02DMYb9wDfIVMA4m6gfJwzNZw0k"
+  },
+  "sealedTs": 1765800000000,
+  "fixedIv": "090909090909090909090909",
+  "fixedNonce": "nonce-for-fixed-iv-test",
+  "fixedPlain": "{\"cmd\":\"ping\",\"via\":\"app\"}",
+  "fixedData": "7Bah8_zVsJuF3_x3ipS5ozpd3pOiSnOLeqjNZRDnMAC_e0_etu2jZXD4"
+}

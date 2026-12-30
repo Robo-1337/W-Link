@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_service_description">Lets PCs paired with this W-Link node see the screen, tap, type, and read the controls of apps, for remote development and testing. It does nothing unless the node is on and its Screen access switch is on, and every use is written to the node\'s audit log.</string>
+</resources>
